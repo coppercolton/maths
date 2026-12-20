@@ -1,0 +1,18 @@
+Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)
+
+==> PathResistance.lean
+'PathResistance.centered_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PathResistance.defect_add' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PathResistance.resistance_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PathResistance.flat_exact' depends on axioms: [propext, Quot.sound, Classical.choice]
+
+==> RampHoldout.lean
+'RampHoldout.centered_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RampHoldout.microscopic_cell_false_uniformity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RampHoldout.centered_zero_mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+==> LoopJoin.lean
+'LoopJoin.mul_adj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LoopJoin.adj_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LoopJoin.determinant_one_is_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LoopJoin.trace_join' depends on axioms: [propext, Classical.choice, Quot.sound]

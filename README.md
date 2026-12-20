@@ -10,4 +10,6 @@ Exploratory mathematical research, Lean checks, and counterexamples. **No proof 
 
 4. [Targeting the missing bound](yang-mills/04-targeting-the-bound/START-HERE.md)
 
-Start with pass 4. For scope, see the [official Clay problem statement](https://www.claymath.org/millennium/yang-mills-the-maths-gap/).
+5. [Connector and parallel-column estimates](yang-mills/05-connector-and-column-estimates/START-HERE.md)
+
+Start with pass 5. For scope, see the [official Clay problem statement](https://www.claymath.org/millennium/yang-mills-the-maths-gap/).

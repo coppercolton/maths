@@ -8,4 +8,6 @@ Exploratory mathematical research, Lean checks, and counterexamples. **No proof 
 2. [Working backward from the gap](yang-mills/02-backward-criteria/01-START-HERE.md)
 3. [Layered proof search and momentum-window test](yang-mills/03-layered-proof-search/START-HERE.md)
 
-Start with pass 3. For scope, see the [official Clay problem statement](https://www.claymath.org/millennium/yang-mills-the-maths-gap/).
+4. [Targeting the missing bound](yang-mills/04-targeting-the-bound/START-HERE.md)
+
+Start with pass 4. For scope, see the [official Clay problem statement](https://www.claymath.org/millennium/yang-mills-the-maths-gap/).

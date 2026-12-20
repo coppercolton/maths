@@ -1,0 +1,15 @@
+Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)
+
+==> TransferJump.lean
+'TransferJump.second_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TransferJump.advanced_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+==> PeriodicSecant.lean
+'PeriodicSecant.signed_ratio_convex' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicSecant.two_sided' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+==> PeriodicTraceHoldout.lean
+'PeriodicTraceHoldout.exact_wraparound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicTraceHoldout.no_monotone_interpretation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicTraceHoldout.null_norm_increases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PeriodicTraceHoldout.null_norm_vanishes' depends on axioms: [propext, Classical.choice, Quot.sound]

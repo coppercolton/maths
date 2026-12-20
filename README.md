@@ -14,4 +14,6 @@ Exploratory mathematical research, Lean checks, and counterexamples. **No proof 
 
 6. [Replica parity and five-dimensional layered lattices](yang-mills/06-replica-parity-and-layer-stacks/START-HERE.md)
 
-Start with pass 6. For scope, see the [official Clay problem statement](https://www.claymath.org/millennium/yang-mills-the-maths-gap/).
+7. [Gauge-orbit recovery and crossed-cut limits](yang-mills/07-gauge-orbit-recovery/START-HERE.md)
+
+Start with pass 7. For scope, see the [official Clay problem statement](https://www.claymath.org/millennium/yang-mills-the-maths-gap/).

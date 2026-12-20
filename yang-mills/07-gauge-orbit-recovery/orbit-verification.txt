@@ -1,0 +1,17 @@
+Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)
+
+==> OrbitRecovery.lean
+'OrbitRecovery.pair_marginals_identical' depends on axioms: [propext]
+'OrbitRecovery.joint_posterior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitRecovery.one_cut_erases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitRecovery.joint_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitRecovery.joint_loss_arbitrarily_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+==> CutDirection.lean
+'CutDirection.complete_cut_law' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutDirection.swap_invisible_on_both_cuts' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutDirection.left_joint_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutDirection.right_joint_table' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutDirection.left_posterior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutDirection.right_posterior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CutDirection.two_positive_models_opposite' depends on axioms: [propext, Classical.choice, Quot.sound]

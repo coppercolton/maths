@@ -12,4 +12,6 @@ Exploratory mathematical research, Lean checks, and counterexamples. **No proof 
 
 5. [Connector and parallel-column estimates](yang-mills/05-connector-and-column-estimates/START-HERE.md)
 
-Start with pass 5. For scope, see the [official Clay problem statement](https://www.claymath.org/millennium/yang-mills-the-maths-gap/).
+6. [Replica parity and five-dimensional layered lattices](yang-mills/06-replica-parity-and-layer-stacks/START-HERE.md)
+
+Start with pass 6. For scope, see the [official Clay problem statement](https://www.claymath.org/millennium/yang-mills-the-maths-gap/).

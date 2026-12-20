@@ -1,0 +1,18 @@
+Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)
+
+==> PlaquetteParity.lean
+'PlaquetteParity.parity_toggle' does not depend on any axioms
+'PlaquetteParity.preserves_iff_even' does not depend on any axioms
+'PlaquetteParity.active_factor_invariant' does not depend on any axioms
+'PlaquetteParity.full_plaquette_toggle' does not depend on any axioms
+
+==> FlatActivation.lean
+'FlatActivation.exact_walsh_table' does not depend on any axioms
+'FlatActivation.flat_vs_minimum' does not depend on any axioms
+'FlatActivation.spanning_satisfied_pairs' does not depend on any axioms
+'FlatActivation.three_mark_failure_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+==> AlignedActivation.lean
+'AlignedActivation.exactly_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlignedActivation.angle_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AlignedActivation.mark_exponent' depends on axioms: [propext, Classical.choice, Quot.sound]

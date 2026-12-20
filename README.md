@@ -1,9 +1,11 @@
 # Maths
 
-Research workspace for mathematical notes, reproducible Lean checks, and counterexamples.
+Exploratory mathematical research, Lean checks, and counterexamples. **No proof of the four-dimensional Yang–Mills mass gap or claim of publishable novelty is presented.** Lean verifies only the finite statements in the source files, not the continuum theory.
 
-## Yang–Mills mass gap
+## Yang–Mills notes
 
-These are exploratory notes. **No proof of the four-dimensional continuum mass gap, Millennium Prize submission, or claim of publication-ready novelty is presented.** The Lean files verify only the individual theorems stated in those files. Reading order and verification commands are given in each pass.
+1. [Lattice and spectral checks](yang-mills/01-lattice-and-spectral/START-HERE.md)
+2. [Working backward from the gap](yang-mills/02-backward-criteria/01-START-HERE.md)
+3. [Layered proof search and momentum-window test](yang-mills/03-layered-proof-search/START-HERE.md)
 
-[Clay Mathematics Institute: official problem statement](https://www.claymath.org/millennium/yang-mills-the-maths-gap/)
+Start with pass 3. For scope, see the [official Clay problem statement](https://www.claymath.org/millennium/yang-mills-the-maths-gap/).

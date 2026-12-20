@@ -1,0 +1,32 @@
+Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)
+
+=== DefectBlock.lean ===
+'DefectBlock.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DefectBlock.exact_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== GuardStress.lean ===
+'GuardStress.arbitrarily_small_absolute_not_relative' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GuardStress.triple_weights_fail' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== MixtureWitness.lean ===
+'MixtureWitness.both_basis_pass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixtureWitness.mixture_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixtureWitness.no_uniform_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MixtureWitness.product_character_fast' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== QuarterDeficit.lean ===
+QuarterDeficit.lean:23:33: warning: unused variable `hk`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'QuarterDeficit.quarter_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarterDeficit.exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarterDeficit.below_midpoint_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== RobustBand.lean ===
+'RobustBand.identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'RobustBand.exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+=== SlabStencil.lean ===
+'SlabStencil.scalar_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SlabStencil.expand_defect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SlabStencil.sum_test' depends on axioms: [propext, Quot.sound, Classical.choice]
+'SlabStencil.all_probes_iff' depends on axioms: [propext, Classical.choice, Quot.sound]

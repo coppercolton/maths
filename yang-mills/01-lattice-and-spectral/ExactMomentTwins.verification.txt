@@ -1,0 +1,10 @@
+Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)
+'MomentTwins.two_pow_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MomentTwins.crossed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MomentTwins.sharp_after' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MomentTwins.positive_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MomentTwins.exact_match' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MomentTwins.endpoints' depends on axioms: [propext, Classical.choice, Quot.sound]
+'MomentTwins.finite_blindness' depends on axioms: [propext, Classical.choice, Quot.sound]
+[(0, 15, 15), (1, 36, 36), (2, 120, 120), (3, 624, 456), (4, 4320, 1800)]
+(8, 4)

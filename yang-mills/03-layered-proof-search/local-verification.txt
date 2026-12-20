@@ -1,0 +1,19 @@
+Lean (version 4.8.0, x86_64-unknown-linux-gnu, commit df668f00e6c0, Release)
+
+==> ProperSubspace.lean
+'ProperSubspace.ones_cauchy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProperSubspace.at_most_k' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProperSubspace.sharp_on_flat_vector' depends on axioms: [propext]
+'ProperSubspace.every_proper_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProperSubspace.full_support_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+==> TailRepair.lean
+'TailRepair.pair_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TailRepair.tail_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TailRepair.repair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TailRepair.aligned_sharp' depends on axioms: [propext]
+
+==> GramHoldout.lean
+'GramHoldout.gram_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GramHoldout.equal_on_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GramHoldout.arbitrarily_small_raw' depends on axioms: [propext, Classical.choice, Quot.sound]

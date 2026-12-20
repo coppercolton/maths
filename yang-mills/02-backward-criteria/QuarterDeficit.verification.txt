@@ -1,0 +1,5 @@
+QuarterDeficit.lean:23:33: warning: unused variable `hk`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+'QuarterDeficit.quarter_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarterDeficit.exclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'QuarterDeficit.below_midpoint_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

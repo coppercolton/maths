@@ -17,3 +17,7 @@ Exploratory mathematical research, Lean checks, and counterexamples. **No proof 
 7. [Gauge-orbit recovery and crossed-cut limits](yang-mills/07-gauge-orbit-recovery/START-HERE.md)
 
 Start with pass 7. For scope, see the [official Clay problem statement](https://www.claymath.org/millennium/yang-mills-the-maths-gap/).
+
+## Gravity
+
+[Differential expansion hypothesis and numerical checks](gravity/README.md)

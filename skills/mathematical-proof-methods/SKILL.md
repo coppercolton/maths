@@ -9,7 +9,7 @@ description: Distill large human- or AI-generated mathematical proofs into under
 
 Turn a large proof into a small, reusable library of mechanisms rather than memorizing thousands of lines. Treat **discovery, formal correctness, statement fidelity, understanding, and transfer** as separate outcomes. A validated proof term is not automatically an understood proof, and a useful analogy is not a theorem.
 
-Start with [the worked Langlands extraction](references/langlands-case-study.md). This skill is an original research workflow inspired by that case and is not a replacement for its mathematical proof.
+Start with [the worked Langlands extraction](references/langlands-case-study.md), then use the [high-rank mechanism map and exact-rational tests](references/rank-window-mechanism.md) as an example of tracing source lemmas, separating assumptions, proving the elementary mechanism, and falsifying the small-rank case. This skill is an original research workflow inspired by that case and is not a replacement for its mathematical proof.
 
 ## 1. Extract the mechanism
 

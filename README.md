@@ -21,3 +21,8 @@ Start with pass 7. For scope, see the [official Clay problem statement](https://
 ## Gravity
 
 [Differential expansion hypothesis and numerical checks](gravity/README.md)
+
+## AI mathematical research toolkit
+
+- [Mathematical Proof Methods skill](skills/mathematical-proof-methods/SKILL.md): extract reusable mechanisms from large formal proofs, test them, and transfer only what survives scrutiny.
+- [Langlands case study and reproduced verification](skills/mathematical-proof-methods/references/langlands-case-study.md): source-linked methods and the independently checked two-theorem p-curvature export; no claim that the full Langlands program is solved.
